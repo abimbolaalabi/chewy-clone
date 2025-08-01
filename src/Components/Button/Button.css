@@ -1,0 +1,13 @@
+.button{background-color: #1c49c2;
+    color: white;
+    padding: 7px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 19px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 32px ;
+    text-wrap: nowrap;
+    border:2px solid white
+}

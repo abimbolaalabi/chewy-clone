@@ -1,0 +1,26 @@
+
+ .search-hero {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 1px 12px;
+  width: 360px;
+  background-color: white;
+
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+  height: 40px;
+  background: transparent;
+  
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+}

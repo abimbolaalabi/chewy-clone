@@ -1,0 +1,24 @@
+.dropDown{display: flex;
+  white-space: nowrap;
+align-items: center;
+justify-content: space-between;
+gap:30px;}
+.country{display: flex;
+         align-items: center;
+         gap:2px}
+.usaFlag{width: 16px;
+  height: 13px;
+  
+  }
+.dropicon{width: 45px;
+          height: 35px;
+        cursor: pointer;}
+.message{display: flex;
+         align-items: center;
+         gap:2px}
+.icon{display: flex;
+     align-items: center;
+      gap:2px}
+.cart{display: flex;
+     align-items: center;
+      gap:2px}

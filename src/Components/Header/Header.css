@@ -1,0 +1,24 @@
+*{margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;}
+.Header {
+  background-color: #1c49c2;
+  height: 70px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap:60px;
+  width: 100%;
+}
+.hero1{display: flex;
+       gap: 30px;}
+.chewy-logo {
+  height: 70px;
+  object-fit: contain;
+}
+.hero2{display: flex;
+       gap: 60;
+      align-items: center;}
+.drop{display: flex;
+      gap:10px}

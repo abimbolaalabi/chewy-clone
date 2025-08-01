@@ -1,0 +1,40 @@
+
+.animal-scroll-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scrollbar-width: none; /* for Firefox */
+}
+
+.animal-scroll-container::-webkit-scrollbar {
+  display: none; /* for Chrome, Safari */
+}
+
+.animal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 100px;
+}
+
+.animal-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+  transition: transform 0.3s ease;
+}
+
+.animal-image:hover {
+  transform: scale(1.05);
+  border-color: #ff9900;
+}
+
+.animal-title {
+  margin-top: 8px;
+  font-size: 14px;
+  text-align: center;
+  color: #333;
+}
