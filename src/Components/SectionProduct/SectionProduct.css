@@ -1,0 +1,183 @@
+/* ProductDisplay.css */
+
+.product-display-container {
+    display: flex;
+    gap: 16px;
+    padding: 24px;
+    background-color: #f7f9fc;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+    
+}
+
+.promo-card {
+    flex-shrink: 0;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.promo-card .promo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.promo-content {
+    position: relative;
+    z-index: 2;
+    padding: 24px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent 70%);
+    color: #ffffff;
+}
+
+.promo-content h3 {
+    margin: 0 0 12px 0;
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.promo-content a {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: underline;
+    font-size: 0.875rem;
+}
+
+.product-item {
+    flex-shrink: 0;
+    width: 250px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.product-item .product-image-wrapper {
+    padding: 16px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-item .product-image {
+    width: 100%;
+    height: auto;
+    max-width: 180px;
+    max-height: 180px;
+    object-fit: contain;
+}
+
+.product-details {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.product-details h4 {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #333333;
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+}
+
+.rating-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.stars {
+    color: #ffc107;
+    font-size: 1.1rem;
+    margin-right: 6px;
+}
+
+.rating-score {
+    font-weight: 600;
+    color: #333333;
+    font-size: 0.9rem;
+    margin-right: 4px;
+}
+
+.review-count {
+    font-size: 0.85rem;
+    color: #666666;
+}
+
+.price-section {
+    margin-top: auto;
+    margin-bottom: 12px;
+}
+
+.original-price {
+    font-size: 0.85rem;
+    color: #888888;
+    text-decoration: line-through;
+    display: block;
+}
+
+.autoship-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #333333;
+}
+
+.autoship-label {
+    background-color: #e6f0ff;
+    color: #0066ff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+.autoship-info {
+    font-size: 0.8rem;
+    color: #d9534f;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.autoship-info::before {
+    content: 'ⓘ';
+    margin-right: 5px;
+    font-size: 1rem;
+    color: #d9534f;
+}
+
+.prescription-item {
+    font-size: 0.8rem;
+    color: #666666;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.prescription-item::before {
+    content: '℞';
+    font-size: 1rem;
+    margin-right: 5px;
+    color: #666666;
+}

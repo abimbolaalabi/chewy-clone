@@ -1,0 +1,74 @@
+.final-sec {
+  width: 100%;
+  padding: 3.5rem 0;
+;
+  color: #2a4680;
+  font-family: sans-serif;
+}
+
+.final-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 0 1.5rem;
+}
+
+/* Top Section */
+.top-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2.5rem;
+}
+
+/* Country */
+.country {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.country img {
+  width: 2rem;
+  object-fit: cover;
+}
+
+/* Links */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  font-weight: 400;
+  text-align: center;
+}
+.links p {
+  cursor: pointer;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+
+  align-items: center;
+  gap: 0.75rem;
+}
+.social-icons img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+
+}
+
+/* App Badges */
+.badges {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.badges img {
+  height: 1.5rem;
+  object-fit: cover;
+}

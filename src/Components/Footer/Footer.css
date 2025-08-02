@@ -1,0 +1,26 @@
+.footer {
+  width: 100%;
+  border-top: 2px solid #d1d5db; /* gray-300 */
+  padding: 0.75rem 1.25rem; /* py-3 px-5 */
+  color: #72799f;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  overflow: hidden;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.privacy-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}

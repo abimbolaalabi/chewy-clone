@@ -1,0 +1,11 @@
+.top img{
+    width: 12rem;
+    height: 12rem;
+    border-radius: 50%; 
+    margin-bottom: 2px;
+}
+.top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

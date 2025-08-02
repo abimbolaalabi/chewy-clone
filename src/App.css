@@ -36,6 +36,8 @@ gap: 40px;
 margin: 10px;
 margin-bottom: 38px;
 
+
+
 justify-content: center;}
 
 .Box{height: 80px;
@@ -45,6 +47,7 @@ background-color:white;
 width: 60%;
 gap: 20px;
 border-radius: 15px;
+padding: 0 32px;
 }
 .piggy{height:60px;
     width: 70px;
@@ -52,3 +55,58 @@ border-radius: 15px;
  }
  .p{color: rgb(109, 109, 247);
     font-size: 14px;}
+.card {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.cardTitle{
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 300;
+  margin-top: 2.75rem;
+  padding-left: 40px;
+}
+.cardWrapper{
+  padding: 0 32px;
+}
+.card {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.cardTitle{
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 300;
+  margin-top: 2.75rem;
+  padding-left: 40px;
+}
+.cardWrapper{
+  padding: 0 32px;
+}
+.secondCard {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+.secondCardTitle{
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 300;
+  margin-top: 2.75rem;
+  padding-left: 40px;
+}
+.secondClassWrapper{
+  padding: 0 32px;
+}
+.sec{
+  margin-top: 2.75rem;
+}
+.sec1{
+    font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 300;
+  margin-top: 2.75rem;
+  padding-left: 40px;
+}
